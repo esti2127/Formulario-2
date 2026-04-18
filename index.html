@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="main.css">
+  <title>Formulario 2</title>
+</head>
+
+<body>
+
+  <h1>Formulario para casos de robo de bicicleta</h1>
+
+  <form>
+
+    <fieldset>
+
+      <legend>Datos del robo</legend>
+
+      <label for="fecha">Día del robo:</label>
+      <input type="date" id="fecha" name="fecha" autofocus tabindex="1"><br><br>
+
+      <label for="hora">Hora del robo:</label>
+      <input type="time" id="hora" name="hora" tabindex="2"><br><br>
+
+      <label for="color">Color de la bicicleta:</label>
+      <input type="color" id="color" name="color" tabindex="3"><br><br>
+
+      <label for="precio">Rango de precio:</label>
+      <input type="range" id="precio" name="precio" min="0" max="5000" tabindex="4"><br><br>
+
+      <label for="tipo-bici">Tipo de bicicleta:</label>
+
+      <select id="tipo-bici" name="tipo-bici" tabindex="5">
+        <option value="" disabled selected>Selecciona una opción</option>
+
+        <optgroup label="Urbana">
+          <option value="clasica">Bicicleta Clásica</option>
+          <option value="plegable">Bicicleta Plegable</option>
+          <option value="electrica">Bicicleta Eléctrica</option>
+          <option value="commuter">Bicicleta Commuter</option>
+        </optgroup>
+
+        <optgroup label="Montaña">
+          <option value="sport">Bicicleta Sport</option>
+          <option value="trail">Bicicleta Trail o Hard Tail</option>
+          <option value="xc">Bicicleta XC o Cross Country</option>
+        </optgroup>
+
+        <optgroup label="Carreras">
+          <option value="granfondo">Bicicleta Gran Fondo</option>
+          <option value="racing">Bicicleta Racing</option>
+          <option value="aero">Bicicleta Aero</option>
+        </optgroup>
+
+      </select><br><br>
+
+      <label for="accesorios">Accesorios:</label>
+
+      <select name="accesorios" id="accesorios" multiple tabindex="6">
+        <option value="ruedines">ruedines</option>
+        <option value="hinchadores">hinchadores</option>
+        <option value="rodillos">rodillos</option>
+        <option value="bomba de aire">bomba de aire</option>
+        <option value="alforja">alforja</option>
+        <option value="silla portabebés">silla portabebés</option>
+      </select><br><br>
+
+      <label for="marca">¿Qué marca era?:</label>
+      <input list="marcas" id="marca" name="marca" placeholder="Elige una marca" tabindex="7">
+      <datalist id="marcas">
+        <option value="specialized">specialized</option>
+        <option value="trek">trek</option>
+        <option value="merida">merida</option>
+        <option value="scott">scott</option>
+        <option value="giant">giant</option>
+        <option value="cube">cube</option>
+        <option value="lapierre">lapierre</option>
+        <option value="orbea">orbea</option>
+        <option value="cannondale">cannondale</option>
+        <option value="bmc">bmc</option>
+        <option value="canyon">canyon</option>
+        <option value="look">look</option>
+        <option value="protek">protek</option>
+        <option value="megamo">megamo</option>
+        <option value="pinarello">pinarello</option>
+        <option value="bianchi">bianchi</option>
+        <option value="bh">bh</option>
+        <option value="factor">factor</option>
+        <option value="ghost">ghost</option>
+        <option value="cervélo">cervélo</option>
+        <option value="argon">argon</option>
+      </datalist>
+
+    </fieldset>
+
+    <button type="reset" tabindex="8">Borrar</button>
+    <button type="submit" tabindex="9">Enviar</button>
+    
+  </form>
+</body>
